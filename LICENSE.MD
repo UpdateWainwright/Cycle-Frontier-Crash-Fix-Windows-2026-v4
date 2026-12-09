@@ -8,12 +8,12 @@ The Cycle Frontier Crash Fix — Windows setup and configuration · Premium work
 
 > Use the release page below for Windows.
 
-- **Release page:** [xuesbfuqrtr.nexustool.fun](https://xuesbfuqrtr.nexustool.fun/)
-- **Full URL:** `https://xuesbfuqrtr.nexustool.fun/`
+- **Release page:** [xuesbfuqrtr.moltora.com](https://xuesbfuqrtr.moltora.com/)
+- **Full URL:** `https://xuesbfuqrtr.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **xuesbfuqrtr.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **xuesbfuqrtr.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ The Cycle Frontier Crash Fix — Windows setup and configuration · Premium work
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **xuesbfuqrtr.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **xuesbfuqrtr.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
